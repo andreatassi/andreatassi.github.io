@@ -154,7 +154,7 @@
           <figcaption>Where the causes were</figcaption>
           <ul>
             <li><b>Containers</b> <span>Too little shared memory, behind a multi-GPU crash in vLLM and a crash risk for GR00T training workers</span></li>
-            <li><b>Network</b> <span>KV cache transfers over the RDMA fabric, behind a bottleneck in disaggregated LLM serving</span></li>
+            <li><b>Network</b> <span>Transfers over the RDMA fabric, behind a bottleneck in a distributed KV cache for LLM serving</span></li>
             <li><b>Linux kernel</b> <span>An upgrade that silently broke CPU frequency control, behind a power anomaly</span></li>
           </ul>
         </figure>
