@@ -100,9 +100,27 @@
         </dl>
         <figure class="energy">
           <figcaption>Energy used for LLM inference</figcaption>
-          <div class="bar"><span>Before</span><div class="track"><i style="--w:100%"></i></div></div>
-          <div class="bar cut"><span>AWS EC2</span><div class="track"><i style="--w:74.6%"></i><b>&minus;25.4%</b></div></div>
-          <div class="bar cut"><span>Bare metal</span><div class="track"><i style="--w:70.2%"></i><b>&minus;29.8%</b></div></div>
+          <div class="pair">
+          <div>
+          <svg aria-label="AWS EC2: energy use down 25.4%" role="img" viewBox="0 0 260 150">
+          <path d="M30 125a100 100 0 0 1 200 0" fill="none" stroke="#e8e2d3" stroke-width="30"></path>
+          <path d="M30 125a100 100 0 0 1 200 0" fill="none" stroke="#f5b81c" stroke-dasharray="234.4 999" stroke-width="30"></path><g class="needle" style="--from:45.7deg">
+          <path d="M130 125L184.5 69.2" stroke="#1b1710" stroke-linecap="round" stroke-width="7"></path></g><circle cx="130" cy="125" fill="#1b1710" r="11"></circle>
+          <path d="M213 125h34" stroke="#1b1710" stroke-width="3"></path>
+          </svg>
+          <p><b>−25.4%</b>AWS EC2</p>
+          </div>
+          <div>
+          <svg aria-label="Bare metal: energy use down 29.8%" role="img" viewBox="0 0 260 150">
+          <path d="M30 125a100 100 0 0 1 200 0" fill="none" stroke="#e8e2d3" stroke-width="30"></path>
+          <path d="M30 125a100 100 0 0 1 200 0" fill="none" stroke="#f5b81c" stroke-dasharray="220.5 999" stroke-width="30"></path><g class="needle" style="--from:53.6deg">
+          <path d="M130 125L176.2 62.2" stroke="#1b1710" stroke-linecap="round" stroke-width="7"></path></g><circle cx="130" cy="125" fill="#1b1710" r="11"></circle>
+          <path d="M213 125h34" stroke="#1b1710" stroke-width="3"></path>
+          </svg>
+          <p><b>−29.8%</b>Bare metal</p>
+          </div>
+          </div>
+          <p class="key">The black mark on the right is the level before.</p>
         </figure>
         </div>
       </article>
@@ -127,8 +145,48 @@
         </dl>
         <figure class="users">
           <figcaption>Users on the same hardware</figcaption>
-          <div class="dots" role="img" aria-label="10 dots for the original users, plus 3 more for the 30% increase"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="new"></i><i class="new"></i><i class="new"></i></div>
-          <p><b>+30%</b> Each dot is a tenth of the original users.</p>
+          <div class="pair">
+          <div>
+          <svg aria-label="Before: 100% of the original users" role="img" viewBox="0 0 250 262"><rect fill="#fff" height="256" rx="8" stroke="#1b1710" stroke-width="5" width="244" x="3" y="3"></rect>
+          <path d="M3 196h244v55a8 8 0 0 1-8 8H11a8 8 0 0 1-8-8z" fill="#1b1710"></path><circle cx="24" cy="214" fill="#f5b81c" r="5"></circle>
+          <path d="M44 214h180" stroke="#7a705c" stroke-dasharray="14 6" stroke-width="5"></path><circle cx="24" cy="238" fill="#f5b81c" r="5"></circle>
+          <path d="M44 238h180" stroke="#7a705c" stroke-dasharray="14 6" stroke-width="5"></path><g><g fill="#1b1710" transform="translate(38.0 168.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(81.5 168.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(125.0 168.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(168.5 168.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(212.0 168.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(38.0 112.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(81.5 112.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(125.0 112.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(168.5 112.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(212.0 112.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g>
+          </svg>
+          <p><b>Before</b>Original 5G Core</p>
+          </div>
+          <div>
+          <svg aria-label="On Kubernetes: 130% of the original users" role="img" viewBox="0 0 250 262"><rect fill="#fff" height="256" rx="8" stroke="#1b1710" stroke-width="5" width="244" x="3" y="3"></rect>
+          <path d="M3 196h244v55a8 8 0 0 1-8 8H11a8 8 0 0 1-8-8z" fill="#1b1710"></path><circle cx="24" cy="214" fill="#f5b81c" r="5"></circle>
+          <path d="M44 214h180" stroke="#7a705c" stroke-dasharray="14 6" stroke-width="5"></path><circle cx="24" cy="238" fill="#f5b81c" r="5"></circle>
+          <path d="M44 238h180" stroke="#7a705c" stroke-dasharray="14 6" stroke-width="5"></path><g><g fill="#1b1710" transform="translate(38.0 168.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(81.5 168.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(125.0 168.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(168.5 168.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(212.0 168.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(38.0 112.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(81.5 112.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(125.0 112.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(168.5 112.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g><g fill="#1b1710" transform="translate(212.0 112.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g class="drop"><g fill="#f5b81c" transform="translate(38.0 56.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g class="drop"><g fill="#f5b81c" transform="translate(81.5 56.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g><g class="drop"><g fill="#f5b81c" transform="translate(125.0 56.0) scale(1.75)"><circle cy="-9" r="5.5"></circle>
+          <path d="M-9 13V6a9 9 0 0 1 18 0v7z"></path></g></g>
+          </svg>
+          <p><b>+30%</b>On Kubernetes</p>
+          </div>
+          </div>
+          <p class="key">The same server, with more users. Each figure is a tenth of the original users.</p>
         </figure>
         </div>
       </article>
@@ -151,13 +209,43 @@
             <dd>vLLM now stops at startup with a clear error instead of crashing later (<a href="https://github.com/vllm-project/vllm/pull/48879">merged upstream</a>). I submitted a similar early warning for training to <a href="https://github.com/NVIDIA/Isaac-GR00T/pull/845">NVIDIA Isaac GR00T</a>. The kernel fault was fixed within days.</dd>
           </div>
         </dl>
-        <figure class="layers">
-          <figcaption>Where the causes were</figcaption>
-          <ul>
-            <li><b>Containers</b> <span>Too little shared memory, behind a multi-GPU crash in vLLM and a crash risk for GR00T training workers</span></li>
-            <li><b>Network</b> <span>Transfers over the RDMA fabric, behind a bottleneck in a distributed KV cache for LLM serving</span></li>
-            <li><b>Linux kernel</b> <span>An upgrade that silently broke CPU frequency control, behind a power anomaly</span></li>
-          </ul>
+        <figure class="causes">
+          <figcaption>From symptom to cause</figcaption>
+          <div class="depth" role="img" aria-label="vLLM crash on multiple GPUs: caused by too little shared memory in containers. Slow distributed KV cache: caused by transfers over the RDMA fabric in the network. Odd power readings: caused by a Linux kernel upgrade that broke CPU frequency control.">
+          <p class="h"></p>
+          <p class="h">vLLM crash on multiple GPUs</p>
+          <p class="h">Slow distributed KV cache</p>
+          <p class="h">Odd power readings</p>
+          <p class="ly l0">AI framework</p>
+          <div class="ce l0 thru">
+          </div>
+          <div class="ce l0 thru">
+          </div>
+          <div class="ce l0 thru">
+          </div>
+          <p class="ly l1">Containers</p>
+          <div class="ce l1 end"><span>Too little shared memory</span>
+          </div>
+          <div class="ce l1 thru">
+          </div>
+          <div class="ce l1 thru">
+          </div>
+          <p class="ly l2">Network</p>
+          <div class="ce l2">
+          </div>
+          <div class="ce l2 end"><span>Transfers over the RDMA fabric</span>
+          </div>
+          <div class="ce l2 thru">
+          </div>
+          <p class="ly l3">Linux kernel</p>
+          <div class="ce l3">
+          </div>
+          <div class="ce l3">
+          </div>
+          <div class="ce l3 end"><span>Upgrade broke CPU frequency control</span>
+          </div>
+          </div>
+          <p class="key">Follow each line from the symptom down to its cause.</p>
         </figure>
         </div>
       </article>
