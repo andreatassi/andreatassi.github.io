@@ -1,0 +1,112 @@
+@font-face { font-family: "Lato"; font-weight: 400; font-display: swap; src: url(../fonts/lato-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Lato"; font-weight: 700; font-display: swap; src: url(../fonts/lato-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Lato"; font-weight: 900; font-display: swap; src: url(../fonts/lato-latin-900-normal.woff2) format("woff2"); }
+
+:root {
+  --ink: #18211e;
+  --muted: #52605a;
+  --line: #d5ddd9;
+  --tint: #eff4f1;
+  --accent: #0a6448;
+  --accent-dark: #074a35;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 "Lato", "Helvetica Neue", Arial, sans-serif;
+}
+
+h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+h1, h2, h3 { font-weight: 900; line-height: 1.2; text-wrap: balance; }
+
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:hover { color: var(--accent-dark); text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.wrap { width: 100%; max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+
+/* Header */
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 2rem;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+.name { font-weight: 900; font-size: 1.125rem; }
+.top nav { display: flex; gap: 1.5rem; }
+.top nav a { color: var(--ink); text-decoration: none; padding: 0.5rem 0; }
+.top nav a:hover { text-decoration: underline; }
+
+/* Headline */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 15rem;
+  gap: 2rem 4rem;
+  align-items: center;
+  padding-top: 3rem;
+  padding-bottom: 4.5rem;
+}
+.hero img { display: block; width: 100%; height: auto; border-radius: 50%; }
+h1 { font-size: clamp(2rem, 1.2rem + 3vw, 3.25rem); line-height: 1.1; letter-spacing: -0.015em; }
+.availability { margin-top: 1.5rem; font-size: 1.25rem; font-weight: 700; line-height: 1.4; }
+.terms { margin-top: 0.25rem; color: var(--muted); }
+
+.buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border: 2px solid var(--accent);
+  border-radius: 4px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.button:hover { background: var(--tint); }
+.button.primary { background: var(--accent); color: #fff; }
+.button.primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+
+/* Sections */
+section { padding: 4rem 0; }
+h2 { font-size: 1.75rem; margin-bottom: 2rem; }
+h3 { font-size: 1.25rem; }
+
+.services { background: var(--tint); }
+.services ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 3rem; list-style: none; }
+.services p { margin-top: 0.6rem; }
+
+.case { padding: 2rem 0; border-top: 1px solid var(--line); }
+.case:last-child { padding-bottom: 0; }
+.case h3 { font-size: 1.375rem; max-width: 34em; }
+.context { margin-top: 0.3rem; color: var(--muted); }
+.case dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem 3rem; margin-top: 1.25rem; }
+dt { font-weight: 700; color: var(--accent); }
+
+.proof { background: var(--tint); }
+.proof dl { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 1.25rem 2rem; }
+.proof dd > ul { list-style: none; }
+.proof dd li + li { margin-top: 0.35rem; }
+
+.contact ul { list-style: none; display: grid; gap: 0.6rem; }
+.contact li { display: grid; grid-template-columns: 6rem minmax(0, 1fr); }
+.contact li span { color: var(--muted); }
+.contact li a { overflow-wrap: anywhere; justify-self: start; }
+
+@media (max-width: 48rem) {
+  .hero { grid-template-columns: 1fr; padding-top: 1rem; padding-bottom: 3rem; }
+  .hero img { width: 8rem; order: -1; }
+  .buttons { gap: 0.5rem; }
+  .button { padding: 0.7rem 0.9rem; }
+  .contact li { grid-template-columns: 4.75rem minmax(0, 1fr); }
+  section { padding: 3rem 0; }
+  .services ul, .case dl { grid-template-columns: 1fr; }
+  .proof dl { grid-template-columns: 1fr; gap: 0.25rem; }
+  .proof dd + dt { margin-top: 1.25rem; }
+}

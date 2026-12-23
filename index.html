@@ -1,254 +1,165 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head profile="http://www.w3.org/2005/10/profile">
-        <link rel="icon" 
-      type="image/gif" 
-      href="/favicon.gif">
-        
-        <title>Andrea Tassi - University of Bristol</title>
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <meta name="author" content="Andrea Tassi">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">        
-        <meta name="description" content="Homepage of Andrea Tassi (LU)" />
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrea Tassi - GPU, Kubernetes and LLM infrastructure contractor</title>
+  <meta name="description" content="Andrea Tassi builds and fixes GPU, Kubernetes and LLM infrastructure. Available for UK contracts from January 2027, remote or hybrid (London, Bristol).">
+  <meta name="author" content="Andrea Tassi">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Andrea Tassi - GPU, Kubernetes and LLM infrastructure contractor">
+  <meta property="og:description" content="I build and fix GPU, Kubernetes and LLM infrastructure. Available for UK contracts from January 2027.">
+  <meta property="og:image" content="https://andreatassi.github.io/img/personal/andrea-tassi.jpg">
+  <link rel="icon" type="image/gif" href="/favicon.gif">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
 
-        <!--CSS styles-->
-        <link rel="stylesheet" href="css/bootstrap.css">
-        <link rel="stylesheet" href="css/font-awesome.min.css">  
-        <link rel="stylesheet" href="css/perfect-scrollbar-0.4.5.min.css">
-        <link rel="stylesheet" href="css/magnific-popup.css">
-        <link rel="stylesheet" href="css/style.css">
-        <link id="theme-style" rel="stylesheet" href="css/styles/default.css">
+<header class="wrap top">
+  <p class="name">Andrea Tassi, PhD</p>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="publication.html">Publications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1>I build and fix GPU, Kubernetes and LLM infrastructure.</h1>
+      <!-- When a contract starts, change the date here and in the two descriptions in <head>. -->
+      <p class="availability">Available for UK contracts from January 2027.</p>
+      <p class="terms">Remote or hybrid (London, Bristol), inside or outside IR35.</p>
+      <div class="buttons">
+        <a class="button primary" href="mailto:andrea.tassi@gmail.com">Email me</a>
+        <a class="button" href="https://www.linkedin.com/in/andreatassi/">LinkedIn</a>
+        <a class="button" href="Andrea_Tassi_CV.pdf">CV (PDF)</a>
+      </div>
+    </div>
+    <img src="img/personal/andrea-tassi.webp" width="480" height="480" alt="Andrea Tassi">
+  </div>
 
-  ga('create', 'UA-65605480-1', 'auto');
-  ga('send', 'pageview');
+  <section class="services">
+    <div class="wrap">
+      <h2>What I can be hired for</h2>
+      <ul>
+        <li>
+          <h3>LLM serving and GPU performance</h3>
+          <p>Serving models with vLLM, SGLang and TensorRT-LLM, and tuning Linux and GPUs for throughput, latency and energy use.</p>
+        </li>
+        <li>
+          <h3>Kubernetes and MLOps platforms</h3>
+          <p>Controllers, GPU scheduling, training and inference pipelines, and GPU CI/CD, on AWS and on bare metal.</p>
+        </li>
+        <li>
+          <h3>Root-cause analysis on multi-node systems</h3>
+          <p>Finding faults across GPUs, network, Linux kernel and Kubernetes, using eBPF, NVML and profiling.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-</script>
+  <section id="work">
+    <div class="wrap">
+      <h2>Case studies</h2>
 
-        <!--/CSS styles-->
-        <!--Javascript files-->
-        <script type="text/javascript" src="js/jquery-1.10.2.js"></script>
-        <script type="text/javascript" src="js/TweenMax.min.js"></script>
-        <script type="text/javascript" src="js/jquery.touchSwipe.min.js"></script>
-        <script type="text/javascript" src="js/jquery.carouFredSel-6.2.1-packed.js"></script>
-        
-        <script type="text/javascript" src="js/modernizr.custom.63321.js"></script>
-        <script type="text/javascript" src="js/jquery.dropdownit.js"></script>
+      <article class="case">
+        <h3>LLM inference energy cut by 25.4% on AWS EC2 and 29.8% on bare metal</h3>
+        <p class="context">Verticular, 2026</p>
+        <dl>
+          <div>
+            <dt>Problem</dt>
+            <dd>LLM servers use more energy than they need to when GPU and CPU frequencies are not matched to the workload.</dd>
+          </div>
+          <div>
+            <dt>What I did</dt>
+            <dd>Benchmarked vLLM, SGLang and TensorRT-LLM, then built a Kubernetes controller that scales GPU and CPU frequencies to each workload's service-level objective.</dd>
+          </div>
+          <div>
+            <dt>Result</dt>
+            <dd>25.4% less energy on AWS EC2 and 29.8% less on bare metal, typically for a 2-9% throughput cost.</dd>
+          </div>
+        </dl>
+      </article>
 
-        <script type="text/javascript" src="js/jquery.stellar.min.js"></script>
-        <script type="text/javascript" src="js/ScrollToPlugin.min.js"></script>
+      <article class="case">
+        <h3>Samsung's 5G Core moved to Kubernetes, with 30% more users on the same hardware</h3>
+        <p class="context">Samsung R&amp;D Institute UK, 2022 to 2025</p>
+        <dl>
+          <div>
+            <dt>Problem</dt>
+            <dd>The 5G Core's network functions were stateful, which limited horizontal scaling, and the certified software had to stay unchanged.</dd>
+          </div>
+          <div>
+            <dt>What I did</dt>
+            <dd>Led the migration with the Lab Director. Re-partitioned the network functions into stateless, horizontally scaled deployments.</dd>
+          </div>
+          <div>
+            <dt>Result</dt>
+            <dd>30% more users on the same hardware, within 3GPP service levels. Now live in operator networks.</dd>
+          </div>
+        </dl>
+      </article>
 
-        <script type="text/javascript" src="js/bootstrap.min.js"></script>
+      <article class="case">
+        <h3>Distributed KV cache bottleneck traced to the RDMA fabric</h3>
+        <p class="context">Verticular, 2026</p>
+        <dl>
+          <div>
+            <dt>Problem</dt>
+            <dd>A distributed KV cache was the bottleneck on a cluster of 50+ NVIDIA Blackwell GPUs across 10 AWS nodes.</dd>
+          </div>
+          <div>
+            <dt>What I did</dt>
+            <dd>Ran the root-cause analysis across the nodes, and built eBPF and NVML telemetry to measure latency per workload.</dd>
+          </div>
+          <div>
+            <dt>Result</dt>
+            <dd>Traced the bottleneck to cache transfers over the RDMA fabric.</dd>
+          </div>
+        </dl>
+      </article>
+    </div>
+  </section>
 
-        <script type="text/javascript" src="js/jquery.mixitup.min.js"></script>
+  <section class="proof">
+    <div class="wrap">
+      <h2>Proof</h2>
+      <dl>
+        <dt>Open source</dt>
+        <dd>
+          <ul>
+            <li>vLLM: fix for a multi-GPU shared-memory crash, <a href="https://github.com/vllm-project/vllm/pull/48879">PR #48879</a> (merged)</li>
+            <li>NVIDIA Isaac GR00T: related pre-flight check, <a href="https://github.com/NVIDIA/Isaac-GR00T/pull/845">PR #845</a> (open, under review)</li>
+          </ul>
+        </dd>
+        <dt>Patents and papers</dt>
+        <dd>12 patents filed and <a href="publication.html">50+ publications</a></dd>
+        <dt>Awards</dt>
+        <dd>IEEE best paper awards at SigTelCom 2017 and VTC-Spring 2019</dd>
+        <dt>Talks</dt>
+        <dd>
+          <ul>
+            <li>GPU energy optimisation: BriCS and NVIDIA event (Isambard-AI), Bristol, July 2026</li>
+            <li>AI orchestration: University of Cambridge and Digital Catapult</li>
+          </ul>
+        </dd>
+      </dl>
+    </div>
+  </section>
 
-        <script type="text/javascript" src="js/masonry.min.js"></script>
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <ul>
+        <li><span>Email</span> <a href="mailto:andrea.tassi@gmail.com">andrea.tassi@gmail.com</a></li>
+        <li><span>LinkedIn</span> <a href="https://www.linkedin.com/in/andreatassi/">linkedin.com/in/andreatassi</a></li>
+        <li><span>GitHub</span> <a href="https://github.com/andreatassi">github.com/andreatassi</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
 
-        <script type="text/javascript" src="js/perfect-scrollbar-0.4.5.with-mousewheel.min.js"></script>
-
-        <script type="text/javascript" src="js/magnific-popup.js"></script>
-        <script type="text/javascript" src="js/custom.js"></script>
-
-        <!--/Javascript files-->
-
-    </head>
-    <body>
-
-        <div id="wrapper">
-            <a href="#sidebar" class="mobilemenu"><i class="icon-reorder"></i></a>
-
-            <div id="sidebar">
-                <div id="main-nav">
-                    <div id="nav-container">
-                        <div id="profile" class="clearfix">
-                            <div class="portrate hidden-xs"></div>
-                            <div class="title">
-                                <h2>Andrea Tassi</h2>
-                                <h3>University of Bristol</h3>
-                            </div>
-                            
-                        </div>
-                        <ul id="navigation">
-                            <li class="currentmenu">
-                              <a href="index.html">
-                                <div class="icon icon-user"></div>
-                                <div class="text">About Me</div>
-                              </a>
-                            </li>  
-                            
-                            <li>
-                              <a href="research.html">
-                                <div class="icon icon-book"></div>
-                                <div class="text">Research</div>
-                              </a>
-                            </li> 
-                            
-                            <li>
-                              <a href="publication.html">
-                                <div class="icon icon-edit"></div>
-                                <div class="text">Publications</div>
-                              </a>
-                            </li> 
-
-
-                            <li>
-                              <a href="contact.html">
-                                  <div class="icon icon-calendar"></div>
-                                  <div class="text">Contacts</div>
-                              </a>
-                            </li>
-
-<!--                            <li>
-                              <a href="cv.pdf">
-                                  <div class="icon icon-download-alt"></div>
-                                  <div class="text">Download CV</div>
-                              </a>
-                            </li>-->
-                        </ul>
-                    </div>        
-                </div>
-                
-                <div class="social-icons">
-                    <ul>
-                        <li><a href="http://uk.linkedin.com/in/andreatassi/"><i class="icon-linkedin"></i></a></li>
-                        <li><a href="https://twitter.com/tassi_andrea"><i class="icon-twitter"></i></a></li>
-                        <li><a href="http://instagram.com/andreatassi/"><i class="icon-instagram"></i></a></li>
-                        <li><a href="http://flickr.com/photos/perseoiin/"><i class="icon-flickr"></i></a></li>
-                    </ul>
-                </div>    
-            </div>
-
-            <div id="main">
-            
-                <div id="biography" class="page home" data-pos="home">
-                    <div class="pageheader">
-                        <div class="headercontent">
-                            <div class="section-container">
-                                
-                                <div class="row">
-                                    <div class="col-sm-2 visible-sm"></div>
-                                    <div class="col-xs-3 col-sm-1 col-md-2">
-                                        <div class="biothumb" style="margin-top: 30px">
-                                            <img alt="image" src="img/personal/p-i.png" width="200" class="img-responsive img-rounded">
-                                        </div>
-                                        
-                                    </div>
-                                    <div class="clearfix visible-sm visible-xs"></div>
-                                    <div class="col-sm-14 col-md-10">
-                                        <h3 class="title">Andrea Tassi</h3>
-                                        <p style="text-align: justify">I am a former Senior Research Associate in Wireless Connectivity for Autonomous Vehicles at the Department of Electrical and Electronic Engineering of the University of Bristol, UK. To find out my next stop out Academia check my <a href="https://www.linkedin.com/in/andreatassi/">LinkedIn</a> page... :)</p>
-
-
-                                        <p style="text-align: justify">I served as <strong>principal system and data architect</strong> of car trials in the Innovate UK VENTURER and FLOURISH Projects, and <strong>developed of a novel open-source low-latency platform providing heterogeneous connectivity</strong> (ITS-G5, Cellular-V2X, mmWave) to Intelligent Transportation Systems. My platform has been deployed across the campus of the University of Bristol, and includes Software-Defined Network (SDN) programmable ITS-G5 DSRC road-side and on-board units. This platform makes possible all the look-ahead/cooperative sensing functionalities offered by the autonomous vehicles we tested.</p>
-                                        <ul type="circle">
-											<li><strong>Lectured and Unit Leader</strong> in Lancaster and Bristol on the topics of Embedded Systems, Wireless Communications and Coding Theory</li>
-											<li><strong>Author of 19 journal papers, 2 book chapters and 29 conference papers</strong> (2 IEEE Transactions journals published in 2017, 2 published in 2018 and 1 published in 2019)</li>
-											<li>Recipient of the <strong>IEEE Best Paper Award</strong> at the SigTelCom 2017, the <strong>IEEE Popularity Award</strong> at the IEEE VNC 2018 and the <strong>IEEE Best Paper Award</strong> at the IEEE VTC-Spring 2019. Member of the COST Action IC1104 'Random Network Coding and Designs over GF(q)'</li>
-											<li><strong>Recipient of a joint grant</strong> from the Faculty of Science and the School of Mathematics of the University of Bristol and of <strong>several travel grants</strong>.</li>
-										</ul>
-										                                    <iframe width="390" height="200" src="https://www.youtube.com/embed/gbK5s6QU_g8?rel=0&amp;start=173" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-<iframe width="390" height="200" src="https://www.youtube.com/embed/tY2rlNuL3OU?start=41" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                                   
-                                    </div>
-                                    
-                                </div>
-                            </div>        
-                        </div>
-                    </div>
-
-                    <div class="pagecontents">
-                        <div class="section color-1">
-                            <div class="section-container">
-                                <div class="row">
-                                    <div class="col-md-5 col-md-offset-1">
-                                        <div class="title text-center">
-                                            <h3>Academic Positions</h3>
-                                        </div>
-                                        <ul class="ul-dates" style="padding-bottom: 29px;">
-                                            <li>
-                                                <div class="dates">
-                                                    <span>Sep. 2019</span>
-                                                    <span>Oct. 2022</span>
-                                                </div>
-                                                <div class="content">
-                                                    <h4>Honorary Senior Research Associate</h4>
-                                                    <p><em>University of Bristol (Bristol, UK)</em>,<br/> Faculty of Engineering</p>
-                                                </div>
-                                            </li>
-                                        </ul>
-                                        <ul class="ul-dates" style="padding-bottom: 12px;">
-                                            <li>
-                                                <div class="dates">
-                                                    <span>Jun. 2015</span>
-                                                    <span>Sep. 2019</span>
-                                                </div>
-                                                <div class="content">
-                                                    <h4>Senior Research Associate in Wireless Connectivity for Autonomous Vehicles</h4>
-                                                    <p><em>University of Bristol (Bristol, UK)</em>,<br/> Faculty of Engineering</p>
-                                                </div>
-                                            </li>
-                                            
-                                        </ul>
-                                        <ul class="ul-dates" style="padding-bottom: 29px;">
-                                            <li>
-                                                <div class="dates">
-                                                    <span>Feb. 2014</span>
-                                                    <span>Jul. 2015</span>
-                                                </div>
-                                                <div class="content">
-                                                    <h4>Postdoctoral Research Associate in Joint Coding Designs for Error Correction</h4>
-                                                    <p><em>Lancaster University (Lancaster, UK)</em>,<br/> School of Computing and Communications</p>
-                                                </div>
-                                            </li>
-                                            
-                                        </ul>
-                                    </div>
-                                    <div class="col-md-5">
-                                        <div class="title text-center">
-                                            <h3>Education</h3>
-                                        </div>
-                                        <ul class="ul-card">
-                                            <li>
-                                                <div class="dy">
-                                                    <span class="degree">Ph.D. </span>
-                                                    <span class="year">2014</span>
-                                                </div>
-                                                <div class="description">
-                                                    <p class="waht">Ph.D. in Telecommunication Systems and Telematics</p>
-                                                    <p class="where">University of Florence (Firenze, IT)</p>
-                                                </div>
-                                            </li>
-                                            <li>
-                                                <div class="dy">
-                                                    <span class="degree">B.S. and M.S.</span><span class="year">Apr. 2010</span>
-                                                </div>
-                                                <div class="description">
-                                                    <p class="waht">Bachelor and Master of Science in Computer Engineering</p>
-                                                    <p class="where">University of Florence (Firenze, IT)</p>
-                                                </div>
-                                            </li>
-                                            
-                                            
-                                        </ul>
-
-                                    </div>    
-                                </div>    
-                            </div>
-                                
-                        </div>                          
-                    </div>
-                </div>
-
-                
-
-                
-            </div>
-        </div>
-    </body>
+</body>
 </html>
-

@@ -1,144 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-<url>
-  <loc>http://andreatassi.uk/</loc>
-  <lastmod>2015-07-26T15:04:04+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/index.html</loc>
-  <lastmod>2015-07-26T15:04:04+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/research.html</loc>
-  <lastmod>2015-07-26T15:04:08+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publication.html</loc>
-  <lastmod>2015-08-21T10:43:10+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/contact.html</loc>
-  <lastmod>2015-07-26T15:04:02+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/Intercept-Prob.pdf</loc>
-  <lastmod>2015-08-21T10:40:47+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/jsac-UEP.pdf</loc>
-  <lastmod>2015-07-25T19:21:38+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/tvt-h264.pdf</loc>
-  <lastmod>2015-07-25T19:23:09+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/MNC-CL.pdf</loc>
-  <lastmod>2015-07-25T19:21:42+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/Resequencing_Delay.pdf</loc>
-  <lastmod>2015-07-25T19:22:46+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/Opt_RLNC.pdf</loc>
-  <lastmod>2015-07-25T19:21:48+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/Mult_ARQ.pdf</loc>
-  <lastmod>2015-07-25T19:21:46+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/DL_LTE.pdf</loc>
-  <lastmod>2015-07-25T19:21:22+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/SC_RLNC.pdf</loc>
-  <lastmod>2015-07-25T19:22:58+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/snow.pdf</loc>
-  <lastmod>2015-07-25T19:23:04+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/eMBMSSAC.pdf</loc>
-  <lastmod>2015-07-25T19:21:28+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/pH264SVC.pdf</loc>
-  <lastmod>2015-07-25T19:22:08+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/BinaryCTS.pdf</loc>
-  <lastmod>2015-07-25T19:21:12+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/Performance_Assessment_FC.pdf</loc>
-  <lastmod>2015-07-25T19:21:52+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/Power_Efficient_RA.pdf</loc>
-  <lastmod>2015-07-25T19:22:39+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/SAT_RLNC.pdf</loc>
-  <lastmod>2015-07-25T19:22:53+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/Video_LTE_RLNC.pdf</loc>
-  <lastmod>2015-07-25T19:23:19+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/Video_Multicast_LTE_RLNC.pdf</loc>
-  <lastmod>2015-07-25T19:23:25+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/Convex_RLNC.pdf</loc>
-  <lastmod>2015-07-25T19:21:18+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/RA_KP.pdf</loc>
-  <lastmod>2015-07-25T19:22:43+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/Pouting_Pervasive.pdf</loc>
-  <lastmod>2015-07-25T19:22:35+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
-<url>
-  <loc>http://andreatassi.uk/publications/PhD-ATassi.pdf</loc>
-  <lastmod>2015-07-25T19:22:32+00:00</lastmod>
-  <changefreq>daily</changefreq>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://andreatassi.uk/</loc></url>
+  <url><loc>https://andreatassi.uk/publication.html</loc></url>
+  <url><loc>https://andreatassi.uk/Andrea_Tassi_CV.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/5g_its.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/5g_its_mmwave.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/5g_video.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/BinaryCTS.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/Convex_RLNC.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/DL_LTE.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/IET_mmWave.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/Intercept-Prob.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/MNC-CL.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/Mult_ARQ.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/Opt_RLNC.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/Performance_Assessment_FC.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/PhD-ATassi.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/Pouting_Pervasive.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/Power_Efficient_RA.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/RA_KP.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/Resequencing_Delay.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/SAT_RLNC.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/SC_RLNC.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/SigTelCom2017_Invited.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/TCOM_Multicast_RLNC.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/Video_LTE_RLNC.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/Video_Multicast_LTE_RLNC.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/ad-hoc-2018.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/agilev2x.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/cavs2019.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/cybSparse.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/delay-rlnc.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/dib.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/eMBMSSAC.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/effmmw.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/fine_v2v.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/ieeevnc2018.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/jsac-UEP.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/mmWave-TVT.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/mmwave_v2v.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/multi_nc.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/pH264SVC.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/pimrc2019.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/secv2x.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/snow.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/sparse-rlnc.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/sparse_nc.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/tvt-h264.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/vtc_mmWave.pdf</loc></url>
+  <url><loc>https://andreatassi.uk/publications/vtc_v2x.pdf</loc></url>
 </urlset>
