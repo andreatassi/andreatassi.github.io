@@ -1,0 +1,71 @@
+ul#navigation li.external:hover .icon, ul#navigation li.currentmenu .icon{
+	color: #c98a00;
+}
+.ul-boxed li {
+	border-left-color:#c98a00;
+}
+ul.ul-card li .dy .year {
+	background-color: #c98a00;
+}
+ul.ul-dates div.dates span {
+	background-color: #c98a00;
+}
+ul.timeline li .date {
+	background: #c98a00;
+}
+ul.timeline li .data {
+	border-left-color: #c98a00;
+}
+.ul-withdetails li .imageoverlay {
+	background: #c98a00;
+}
+.cd-active.cd-dropdown > span {
+	color: #c98a00;
+}
+.cd-active.cd-dropdown ul li span:hover {
+	background: #c98a00;
+}
+.pitems .pubmain .pubassets {
+	border-top-color:#c98a00; 
+}
+.pitems .pubmain .pubassets a:hover,.pitems .pubmain .pubassets a:focus,.pitems .pubmain .pubassets a.pubcollapse {
+	background: #c98a00;
+}
+.contact-office .icon-huge, .contact-lab .icon-huge {
+	color: #c98a00;
+}
+
+/* socpndary color 
+**************************************************/
+ul.ul-card li .dy .degree {
+	background-color: #b37b00;
+}
+ul.ul-dates div.dates span:last-child {
+	background-color: #b37b00;
+}
+ul.timeline li.open .circle {
+	background-color: #b37b00;
+}
+ul.timeline li.open .data {
+	border-color: #b37b00;
+}
+#labp-heads-wrap {
+	background-color: #b37b00;
+}
+#labp-heads-wrap:after{
+	border-top-color: #b37b00;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* publication type badges */
+.label-success { background-color: #8a6000; }

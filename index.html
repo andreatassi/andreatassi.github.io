@@ -11,10 +11,15 @@
   <meta property="og:description" content="I build and fix GPU, Kubernetes and LLM infrastructure. Available for UK contracts from January 2027.">
   <meta property="og:image" content="https://andreatassi.github.io/img/personal/andrea-tassi.jpg">
   <link rel="icon" type="image/gif" href="/favicon.gif">
+  <meta name="theme-color" content="#f5b81c">
+  <link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
 
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="gold">
 <header class="wrap top">
   <p class="name">Andrea Tassi, PhD</p>
   <nav aria-label="Main">
@@ -24,8 +29,7 @@
   </nav>
 </header>
 
-<main>
-  <div class="wrap hero">
+<div class="wrap hero" id="main">
     <div>
       <h1>I build and fix GPU, Kubernetes and LLM infrastructure.</h1>
       <!-- When a contract starts, change the date here and in the two descriptions in <head>. -->
@@ -37,8 +41,11 @@
         <a class="button" href="Andrea_Tassi_CV.pdf">CV (PDF)</a>
       </div>
     </div>
-    <img src="img/personal/andrea-tassi.webp" width="480" height="480" alt="Andrea Tassi">
+    <img src="img/personal/andrea-tassi.webp" width="803" height="803" alt="Andrea Tassi">
   </div>
+</div>
+
+<main>
 
   <section class="services">
     <div class="wrap">
@@ -67,6 +74,7 @@
       <article class="case">
         <h3>LLM inference energy cut by 25.4% on AWS EC2 and 29.8% on bare metal</h3>
         <p class="context">Verticular, 2026</p>
+        <div class="split">
         <dl>
           <div>
             <dt>Problem</dt>
@@ -81,11 +89,19 @@
             <dd>25.4% less energy on AWS EC2 and 29.8% less on bare metal, typically for a 2-9% throughput cost.</dd>
           </div>
         </dl>
+        <figure class="energy">
+          <figcaption>Energy used for LLM inference</figcaption>
+          <div class="bar"><span>Before</span><div class="track"><i style="--w:100%"></i></div></div>
+          <div class="bar cut"><span>AWS EC2</span><div class="track"><i style="--w:74.6%"></i><b>&minus;25.4%</b></div></div>
+          <div class="bar cut"><span>Bare metal</span><div class="track"><i style="--w:70.2%"></i><b>&minus;29.8%</b></div></div>
+        </figure>
+        </div>
       </article>
 
       <article class="case">
         <h3>Samsung's 5G Core moved to Kubernetes, with 30% more users on the same hardware</h3>
         <p class="context">Samsung R&amp;D Institute UK, 2022 to 2025</p>
+        <div class="split">
         <dl>
           <div>
             <dt>Problem</dt>
@@ -100,11 +116,18 @@
             <dd>30% more users on the same hardware, within 3GPP service levels. Now live in operator networks.</dd>
           </div>
         </dl>
+        <figure class="users">
+          <figcaption>Users on the same hardware</figcaption>
+          <div class="dots" role="img" aria-label="10 dots for the original users, plus 3 more for the 30% increase"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="new"></i><i class="new"></i><i class="new"></i></div>
+          <p><b>+30%</b> Each dot is a tenth of the original users.</p>
+        </figure>
+        </div>
       </article>
 
       <article class="case">
         <h3>Distributed KV cache bottleneck traced to the RDMA fabric</h3>
         <p class="context">Verticular, 2026</p>
+        <div class="split">
         <dl>
           <div>
             <dt>Problem</dt>
@@ -119,6 +142,19 @@
             <dd>Traced the bottleneck to cache transfers over the RDMA fabric.</dd>
           </div>
         </dl>
+        <figure class="fabric">
+          <figcaption>The bottleneck in the cluster</figcaption>
+          <svg viewBox="0 0 480 260" role="img" aria-label="Two rows of five AWS nodes joined by the RDMA fabric, which is highlighted as the bottleneck">
+            <text x="20" y="20">10 AWS nodes</text>
+            <path class="link" d="M56 74V112"/><rect class="node" x="20" y="34" width="72" height="40" rx="3"/><path class="slot" d="M30 48h52M30 60h52"/><path class="link" d="M56 186V148"/><rect class="node" x="20" y="186" width="72" height="40" rx="3"/><path class="slot" d="M30 200h52M30 212h52"/><path class="link" d="M148 74V112"/><rect class="node" x="112" y="34" width="72" height="40" rx="3"/><path class="slot" d="M122 48h52M122 60h52"/><path class="link" d="M148 186V148"/><rect class="node" x="112" y="186" width="72" height="40" rx="3"/><path class="slot" d="M122 200h52M122 212h52"/><path class="link" d="M240 74V112"/><rect class="node" x="204" y="34" width="72" height="40" rx="3"/><path class="slot" d="M214 48h52M214 60h52"/><path class="link" d="M240 186V148"/><rect class="node" x="204" y="186" width="72" height="40" rx="3"/><path class="slot" d="M214 200h52M214 212h52"/><path class="link" d="M332 74V112"/><rect class="node" x="296" y="34" width="72" height="40" rx="3"/><path class="slot" d="M306 48h52M306 60h52"/><path class="link" d="M332 186V148"/><rect class="node" x="296" y="186" width="72" height="40" rx="3"/><path class="slot" d="M306 200h52M306 212h52"/><path class="link" d="M424 74V112"/><rect class="node" x="388" y="34" width="72" height="40" rx="3"/><path class="slot" d="M398 48h52M398 60h52"/><path class="link" d="M424 186V148"/><rect class="node" x="388" y="186" width="72" height="40" rx="3"/><path class="slot" d="M398 200h52M398 212h52"/>
+            <rect class="bus" x="0" y="112" width="480" height="36"/>
+            <path class="flow" d="M0 130H480"/>
+            <rect class="bus" x="155" y="112" width="170" height="36"/>
+            <text class="on" x="240" y="136" text-anchor="middle">RDMA fabric</text>
+            <text x="20" y="250">50+ NVIDIA Blackwell GPUs</text>
+          </svg>
+        </figure>
+        </div>
       </article>
     </div>
   </section>
@@ -149,7 +185,7 @@
     </div>
   </section>
 
-  <section class="contact" id="contact">
+  <section class="contact gold" id="contact">
     <div class="wrap">
       <h2>Contact</h2>
       <ul>
