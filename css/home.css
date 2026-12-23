@@ -195,14 +195,6 @@ details p { margin-top: 0.6rem; }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
   @view-transition { navigation: auto; }
-
-  @supports (animation-timeline: view()) {
-    .pair svg { view-timeline: --graphic; }
-    .needle { transform-box: view-box; transform-origin: 130px 125px; animation: ease-down linear both; animation-timeline: --graphic; animation-range: entry 0% entry 100%; }
-    @keyframes ease-down { from { transform: rotate(var(--from)); } }
-    .drop { animation: arrive linear both; animation-timeline: --graphic; animation-range: entry 0% entry 100%; }
-    @keyframes arrive { from { transform: translateY(-3.5rem); opacity: 0; } }
-  }
 }
 
 @media print { .buttons, .top nav { display: none; } }
