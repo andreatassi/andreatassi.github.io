@@ -111,14 +111,11 @@ figcaption { font-weight: 700; margin-bottom: 1rem; }
 .users p { margin-top: 1rem; display: flex; align-items: center; gap: 1rem; color: var(--muted); line-height: 1.4; }
 .users b { flex: none; font-size: 2.75rem; line-height: 1; font-weight: 800; font-stretch: 112%; color: var(--ink); }
 
-.fabric svg { display: block; width: 100%; height: auto; }
-.fabric text { font: 600 15px "Archivo", Arial, sans-serif; fill: var(--ink); }
-.fabric .on { font-weight: 800; }
-.node { fill: var(--ink); }
-.slot { stroke: #fff; stroke-width: 3; }
-.link { stroke: var(--ink); stroke-width: 2; }
-.bus { fill: var(--gold); }
-.flow { stroke: var(--ink); stroke-width: 6; stroke-dasharray: 14 18; fill: none; }
+.layers ul { list-style: none; display: grid; gap: 0.5rem; }
+.layers li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); }
+.layers b, .layers span { padding: 1rem; }
+.layers b { background: var(--gold); font-weight: 800; border-radius: 4px 0 0 4px; }
+.layers span { background: var(--ink); color: #fff; line-height: 1.45; border-radius: 0 4px 4px 0; }
 
 /* Proof */
 .proof { padding-top: 0; }
@@ -141,7 +138,8 @@ figcaption { font-weight: 700; margin-bottom: 1rem; }
   .proof dl { grid-template-columns: minmax(0, 1fr); }
   .proof dt { padding-bottom: 0; }
   .proof dd { padding-top: 0.25rem; border-top: 0; }
-  .fabric text { font-size: 21px; }
+  .layers li { grid-template-columns: 7.25rem minmax(0, 1fr); }
+  .layers b, .layers span { padding: 0.85rem 0.75rem; }
   .contact li { grid-template-columns: 4.75rem minmax(0, 1fr); }
 }
 
@@ -149,9 +147,6 @@ figcaption { font-weight: 700; margin-bottom: 1rem; }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
   @view-transition { navigation: auto; }
-
-  .flow { animation: flow 1.6s linear infinite; }
-  @keyframes flow { to { stroke-dashoffset: -32; } }
 
   @supports (animation-timeline: view()) {
     .cut .track i { animation: shrink linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }

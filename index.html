@@ -53,15 +53,15 @@
       <ul>
         <li>
           <h3>LLM serving and GPU performance</h3>
-          <p>Serving models with vLLM, SGLang and TensorRT-LLM, and tuning Linux and GPUs for throughput, latency and energy use.</p>
+          <p>Serving models with vLLM, SGLang and TensorRT-LLM, including disaggregated serving, and tuning Linux and GPUs for throughput, latency and energy use.</p>
         </li>
         <li>
           <h3>Kubernetes and MLOps platforms</h3>
           <p>Controllers, GPU scheduling, training and inference pipelines, and GPU CI/CD, on AWS and on bare metal.</p>
         </li>
         <li>
-          <h3>Root-cause analysis on multi-node systems</h3>
-          <p>Finding faults across GPUs, network, Linux kernel and Kubernetes, using eBPF, NVML and profiling.</p>
+          <h3>AI/ML reliability and root-cause analysis</h3>
+          <p>Finding why training and inference crash or slow down on multi-node systems, from Kubernetes and containers to the network and Linux kernel, and fixing the cause.</p>
         </li>
       </ul>
     </div>
@@ -125,34 +125,30 @@
       </article>
 
       <article class="case">
-        <h3>Distributed KV cache bottleneck traced to the RDMA fabric</h3>
-        <p class="context">Verticular, 2026</p>
+        <h3>AI/ML crashes and slowdowns traced to the layer that caused them</h3>
+        <p class="context">Verticular and open source, 2026</p>
         <div class="split">
         <dl>
           <div>
             <dt>Problem</dt>
-            <dd>A distributed KV cache was the bottleneck on a cluster of 50+ NVIDIA Blackwell GPUs across 10 AWS nodes.</dd>
+            <dd>Training and inference faults often start below the AI framework, so the error appears late and points to the wrong place.</dd>
           </div>
           <div>
             <dt>What I did</dt>
-            <dd>Ran the root-cause analysis across the nodes, and built eBPF and NVML telemetry to measure latency per workload.</dd>
+            <dd>Diagnosed failures in containers, the network and the Linux kernel, on systems of up to 50+ NVIDIA Blackwell GPUs across 10 AWS nodes. Built eBPF and NVML telemetry to measure latency per workload.</dd>
           </div>
           <div>
             <dt>Result</dt>
-            <dd>Traced the bottleneck to cache transfers over the RDMA fabric.</dd>
+            <dd>vLLM now stops at startup with a clear error instead of crashing later (<a href="https://github.com/vllm-project/vllm/pull/48879">merged upstream</a>). I submitted a similar early warning for training to <a href="https://github.com/NVIDIA/Isaac-GR00T/pull/845">NVIDIA Isaac GR00T</a>. The kernel fault was fixed within days.</dd>
           </div>
         </dl>
-        <figure class="fabric">
-          <figcaption>The bottleneck in the cluster</figcaption>
-          <svg viewBox="0 0 480 260" role="img" aria-label="Two rows of five AWS nodes joined by the RDMA fabric, which is highlighted as the bottleneck">
-            <text x="20" y="20">10 AWS nodes</text>
-            <path class="link" d="M56 74V112"/><rect class="node" x="20" y="34" width="72" height="40" rx="3"/><path class="slot" d="M30 48h52M30 60h52"/><path class="link" d="M56 186V148"/><rect class="node" x="20" y="186" width="72" height="40" rx="3"/><path class="slot" d="M30 200h52M30 212h52"/><path class="link" d="M148 74V112"/><rect class="node" x="112" y="34" width="72" height="40" rx="3"/><path class="slot" d="M122 48h52M122 60h52"/><path class="link" d="M148 186V148"/><rect class="node" x="112" y="186" width="72" height="40" rx="3"/><path class="slot" d="M122 200h52M122 212h52"/><path class="link" d="M240 74V112"/><rect class="node" x="204" y="34" width="72" height="40" rx="3"/><path class="slot" d="M214 48h52M214 60h52"/><path class="link" d="M240 186V148"/><rect class="node" x="204" y="186" width="72" height="40" rx="3"/><path class="slot" d="M214 200h52M214 212h52"/><path class="link" d="M332 74V112"/><rect class="node" x="296" y="34" width="72" height="40" rx="3"/><path class="slot" d="M306 48h52M306 60h52"/><path class="link" d="M332 186V148"/><rect class="node" x="296" y="186" width="72" height="40" rx="3"/><path class="slot" d="M306 200h52M306 212h52"/><path class="link" d="M424 74V112"/><rect class="node" x="388" y="34" width="72" height="40" rx="3"/><path class="slot" d="M398 48h52M398 60h52"/><path class="link" d="M424 186V148"/><rect class="node" x="388" y="186" width="72" height="40" rx="3"/><path class="slot" d="M398 200h52M398 212h52"/>
-            <rect class="bus" x="0" y="112" width="480" height="36"/>
-            <path class="flow" d="M0 130H480"/>
-            <rect class="bus" x="155" y="112" width="170" height="36"/>
-            <text class="on" x="240" y="136" text-anchor="middle">RDMA fabric</text>
-            <text x="20" y="250">50+ NVIDIA Blackwell GPUs</text>
-          </svg>
+        <figure class="layers">
+          <figcaption>Where the causes were</figcaption>
+          <ul>
+            <li><b>Containers</b> <span>Too little shared memory, behind a multi-GPU crash in vLLM and a crash risk for GR00T training workers</span></li>
+            <li><b>Network</b> <span>KV cache transfers over the RDMA fabric, behind a bottleneck in disaggregated LLM serving</span></li>
+            <li><b>Linux kernel</b> <span>An upgrade that silently broke CPU frequency control, behind a power anomaly</span></li>
+          </ul>
         </figure>
         </div>
       </article>
