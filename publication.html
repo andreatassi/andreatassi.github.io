@@ -40,7 +40,7 @@
 
 <div class="wrap pub-head" id="main">
   <h1>Publications</h1>
-  <p class="terms">Papers on wireless networks, network coding and connected vehicles, from 2010 to 2019.</p>
+  <p class="terms">Papers on AI and 5G/6G infrastructure, wireless networks, network coding and connected vehicles, from 2010 to 2026.</p>
 </div>
 </div>
 
@@ -48,9 +48,9 @@
   <form class="wrap" autocomplete="off">
     <fieldset class="filter">
       <legend>Show</legend>
-        <label><input type="radio" name="type" value="all" checked> All <span>51</span></label>
-        <label><input type="radio" name="type" value="jpaper"> Journal papers <span>19</span></label>
-        <label><input type="radio" name="type" value="cpaper"> Conference papers <span>29</span></label>
+        <label><input type="radio" name="type" value="all" checked> All <span>56</span></label>
+        <label><input type="radio" name="type" value="jpaper"> Journal papers <span>23</span></label>
+        <label><input type="radio" name="type" value="cpaper"> Conference papers <span>30</span></label>
         <label><input type="radio" name="type" value="book"> Book chapters <span>2</span></label>
         <label><input type="radio" name="type" value="phd"> PhD thesis <span>1</span></label>
     </fieldset>
@@ -60,6 +60,58 @@
       <div class="wrap">
         <h2>Journal papers</h2>
         <ol>
+          <li id="J23">
+            <p class="year">2026 <span>J23</span></p>
+            <div>
+              <h3>Future Factories With 6G: Agentic AI and Cyber-Physical Digital Twins</h3>
+              <p>Haiyuan Li, Hari Madhukumar, Nicholas Methley, Xuewen Chen, Yulei Wu, Juan Parra-Ullauri, Vishnu Sharma, Jeongran Lee, Arndt Ryo Koblitz, Matthew Andrews, Sige Liu, Yansha Deng, Oluwatayo Y. Kolawole, <b>Andrea Tassi</b>, Dimitra Simeonidou</p>
+              <p class="venue">IEEE Internet of Things Journal, vol. 13, no. 9, pp. 17990-18006, May 2026</p>
+              <p class="links"><a href="https://doi.org/10.1109/jiot.2025.3623075">Publisher</a></p>
+              <details>
+                <summary>Abstract</summary>
+                <p>Industry 5.0 envisions a cyber-physical future where humans and robots collaborate harmoniously, empowered by 6G connectivity and intelligent automation. Central to this vision is the ability to autonomously configure complex production pipelines based on diverse and evolving human intents. Existing orchestration technologies exhibit critical shortcomings in terms of self-learning, validation, error diagnosis, and rectification capabilities. To this end, we propose an Agentic AI orchestration framework that interprets human intents and dynamically assembles optimal technology pipelines using a self-improving, retrieval-augmented Large Language Model (LLM) and a Bayesian contextual-bandit selector. This enables dynamic adaptation in unpredictable factory environments. Our solution is validated in a cyber-physical testbed integrating Digital Twins (DTs), distributed AI, robotics, and real-world network infrastructure. Compared to baseline LLMs, our system reduces orchestration iterations by over 94% for a given intent and by around 90% for an unseen intent, showing rapid convergence and strong generalization. Real-world deployments mirror DT results, confirming both the fidelity of the simulation and the practical value of intent-driven orchestration for human-centric manufacturing.</p>
+              </details>
+            </div>
+          </li>
+          <li id="J22">
+            <p class="year">2026 <span>J22</span></p>
+            <div>
+              <h3>Optimized Split Computing Framework for Edge and Core Devices</h3>
+              <p><b>Andrea Tassi</b>, Oluwatayo Yetunde Kolawole, Joan Pujol Roig, Daniel Warren</p>
+              <p class="venue">IEEE Transactions on Vehicular Technology, vol. 75, no. 3, pp. 5233-5238, March 2026</p>
+              <p class="links"><a href="https://arxiv.org/abs/2509.06049">arXiv</a> <a href="https://doi.org/10.1109/tvt.2025.3608069">Publisher</a></p>
+              <details>
+                <summary>Abstract</summary>
+                <p>With mobile networks expected to support services with stringent requirements that ensure high-quality user experience, the ability to apply Feed-Forward Neural Network (FFNN) models to User Equipment (UE) use cases has become critical. Given that UEs have limited resources, running FFNNs directly on UEs is an intrinsically challenging problem. This letter proposes an optimization framework for split computing applications where an FFNN model is partitioned into multiple sections, and executed by UEs, edge- and core-located nodes to reduce the required UE computational footprint while containing the inference time. An efficient heuristic strategy for solving the optimization problem is also provided. The proposed framework is shown to be robust in heterogeneous settings, eliminating the need for retraining and reducing the UE's memory (CPU) footprint by over 33.6% (60%).</p>
+              </details>
+            </div>
+          </li>
+          <li id="J21">
+            <p class="year">2025 <span>J21</span></p>
+            <div>
+              <h3>Lifecycle Management of Trustworthy AI Models in 6G Networks: The REASON Approach</h3>
+              <p>Juan Parra-Ullauri, Xueqing Zhou, Shadi Moazzeni, Rasheed Hussain, Xenofon Vasilakos, Yulei Wu, Renjith Baby, M. M. Hassan Mahmud, Gabriele Incorvaia, Darryl Hond, Hamid Asgari, <b>Andrea Tassi</b>, Daniel Warren, Dimitra Simeonidou</p>
+              <p class="venue">IEEE Wireless Communications, vol. 32, no. 2, pp. 42-51, April 2025</p>
+              <p class="links"><a href="https://arxiv.org/abs/2504.02406">arXiv</a> <a href="https://doi.org/10.1109/mwc.001.2400288">Publisher</a></p>
+              <details>
+                <summary>Abstract</summary>
+                <p>Artificial intelligence (AI) is expected to play a key role in 6G networks, including optimizing system management, operation, and evolution. This requires systematic lifecycle management of AI models, ensuring their impact on services and stakeholders is continuously monitored. While current 6G initiatives introduce AI, they often fall short in addressing end-to-end intelligence and crucial aspects like trust, transparency, privacy, and verifiability. Trustworthy AI is vital, especially for critical infrastructures like 6G. This article introduces the REASON approach for holistically addressing AI's native integration and trustworthiness in future 6G networks. The approach comprises AI orchestration (AIO) for model lifecycle management, cognition (COG) for performance evaluation and explanation, and AI monitoring (AIM) for tracking and feedback. Digital twin (DT) technology is leveraged to facilitate real-time monitoring and scenario testing, which are essential for AIO, COG, and AIM. We demonstrate this approach through an AI-enabled xAPP use case, leveraging a DT platform to validate, explain, and deploy trustworthy AI models.</p>
+              </details>
+            </div>
+          </li>
+          <li id="J20">
+            <p class="year">2024 <span>J20</span></p>
+            <div>
+              <h3>On Optimization of Next-Generation Microservice-Based Core Networks</h3>
+              <p><b>Andrea Tassi</b>, Daniel Warren, Yue Wang, Deval Bhamare, Rasoul Behravesh</p>
+              <p class="venue">IEEE Transactions on Vehicular Technology, vol. 73, no. 6, pp. 9199-9204, June 2024</p>
+              <p class="links"><a href="https://arxiv.org/abs/2401.09062">arXiv</a> <a href="https://doi.org/10.1109/tvt.2024.3355335">Publisher</a></p>
+              <details>
+                <summary>Abstract</summary>
+                <p>Next-generation mobile core networks are required to be scalable and capable of efficiently utilizing heterogeneous bare metal resources that may include edge servers. To this end, microservice-based solutions where control plane procedures are deconstructed in their fundamental building blocks are gaining momentum. This letter proposes an optimization framework delivering the partitioning and mapping of large-scale microservice graphs onto heterogeneous bare metal deployments while minimizing the total network traffic among servers. An efficient heuristic strategy for solving the optimization problem is also provided. Simulation results show that, with the proposed framework, a microservice-based core can consistently support the requested load in heterogeneous bare metal deployments even when alternative architecture fails. Besides, our framework ensures an overall reduction in the control plane-related network traffic if compared to current core architectures.</p>
+              </details>
+            </div>
+          </li>
           <li id="J19">
             <p class="year">2019 <span>J19</span></p>
             <div>
@@ -330,6 +382,19 @@
       <div class="wrap">
         <h2>Conference papers</h2>
         <ol>
+          <li id="C30">
+            <p class="year">2020 <span>C30</span></p>
+            <div>
+              <h3>On Urban Traffic Flow Benefits of Connected and Automated Vehicles</h3>
+              <p>Ioannis Mavromatis, <b>Andrea Tassi</b>, Robert J. Piechocki, Mahesh Sooriyabandara</p>
+              <p class="venue">IEEE VTC-Spring 2020, Antwerp, BE, May 2020</p>
+              <p class="links"><a href="https://arxiv.org/abs/2004.00706">arXiv</a> <a href="https://doi.org/10.1109/vtc2020-spring48590.2020.9128758">Publisher</a></p>
+              <details>
+                <summary>Abstract</summary>
+                <p>Automated Vehicles are an integral part of Intelligent Transportation Systems (ITSs) and are expected to play a crucial role in the future mobility services. This paper investigates two classes of self-driving vehicles: (i) Level 4&amp;5 Automated Vehicles (AVs) that rely solely on their on-board sensors for environmental perception tasks, and (ii) Connected and Automated Vehicles (CAVs), leveraging connectivity to further enhance perception via driving intention and sensor information sharing. Our investigation considers and quantifies the impact of each vehicle group in large urban road networks in Europe and in the USA. The key performance metrics are the traffic congestion, average speed and average trip time. Specifically, the numerical studies show that the traffic congestion can be reduced by up to a factor of four, while the average flow speeds of CAV group remains closer to the speed limits and can be up to 300% greater than the human-driven vehicles. Finally, traffic situations are also studied, indicating that even a small market penetration of CAVs will have a substantial net positive effect on the traffic flows.</p>
+              </details>
+            </div>
+          </li>
           <li id="C29">
             <p class="year">2019 <span>C29</span></p>
             <div>
